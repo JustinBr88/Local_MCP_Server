@@ -1,0 +1,64 @@
+{
+  "clientes": [
+    {
+      "id": "CLI-1001",
+      "nombre": "Mariana Gomez",
+      "email": "mariana.gomez@example.com",
+      "documento": "30123456",
+      "telefono": "+54 11 4567-8901",
+      "estado": "activo",
+      "segmento": "premium",
+      "pais": "Argentina",
+      "ciudad": "Buenos Aires",
+      "fecha_alta": "2022-03-14"
+    },
+    {
+      "id": "CLI-1002",
+      "nombre": "Lucas Fernandez",
+      "email": "lucas.fernandez@example.com",
+      "documento": "28456789",
+      "telefono": "+54 351 555-0123",
+      "estado": "pendiente",
+      "segmento": "pyme",
+      "pais": "Argentina",
+      "ciudad": "Cordoba",
+      "fecha_alta": "2023-08-02"
+    },
+    {
+      "id": "CLI-1003",
+      "nombre": "Sofia Rodriguez",
+      "email": "sofia.rodriguez@example.com",
+      "documento": "33777888",
+      "telefono": "+598 2 900-1122",
+      "estado": "activo",
+      "segmento": "enterprise",
+      "pais": "Uruguay",
+      "ciudad": "Montevideo",
+      "fecha_alta": "2021-11-25"
+    },
+    {
+      "id": "CLI-1004",
+      "nombre": "Diego Pereira",
+      "email": "diego.pereira@example.com",
+      "documento": "25999111",
+      "telefono": "+56 2 2345-6789",
+      "estado": "bloqueado",
+      "segmento": "retail",
+      "pais": "Chile",
+      "ciudad": "Santiago",
+      "fecha_alta": "2020-06-18"
+    },
+    {
+      "id": "CLI-1005",
+      "nombre": "Valentina Silva",
+      "email": "valentina.silva@example.com",
+      "documento": "32111222",
+      "telefono": "+595 21 555-7788",
+      "estado": "inactivo",
+      "segmento": "premium",
+      "pais": "Paraguay",
+      "ciudad": "Asuncion",
+      "fecha_alta": "2019-09-30"
+    }
+  ]
+}
